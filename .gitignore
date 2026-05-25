@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+
+# Large generated files
+dataset/train_processed.csv
+dataset/test_processed.csv
+models/knearest_neighbors_model.pkl
+models/random_forest_model.pkl
+models/logistic_regression_model.pkl
+models/decision_tree_model.pkl
